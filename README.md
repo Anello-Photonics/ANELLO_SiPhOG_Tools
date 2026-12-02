@@ -4,7 +4,7 @@ Use the SiPhOG Firmware Loader to update application firmware on ANELLO SiPhOG u
 
 1. Open the [latest SiPhOG Firmware Loader release](https://github.com/Anello-Photonics/ANELLO_SiPhOG_Tools/releases/latest) and download the build for your computer from **Assets**.
 2. Obtain the application firmware (`.hex`) for your unit from your ANELLO support contact.
-3. Download the [SiPhOG Firmware Update Guide (Word)](./docs/SiPhOG_Bootloader_User_Guide.docx?raw=true) and follow its update instructions. The guide also covers recovery after an interrupted update.
+3. Download the [SiPhOG Firmware Update Guide (PDF)](./docs/SiPhOG_Bootloader_User_Guide.pdf?raw=true) and follow its update instructions. The guide also covers recovery after an interrupted update.
 
 | Computer | Download |
 | --- | --- |
